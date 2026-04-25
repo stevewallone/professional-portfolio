@@ -1,5 +1,6 @@
 import { FadeUp } from '@/components/ui/FadeUp'
 import { SectionLabel } from '@/components/ui/SectionLabel'
+import { CurrentYear } from '@/components/ui/CurrentYear'
 
 const audienceCTAs = [
   {
@@ -82,7 +83,7 @@ export function Contact() {
 
       {/* Footer */}
       <div className="max-w-6xl mx-auto mt-24 pt-8 border-t border-border flex justify-between items-center">
-        <p className="text-text-muted text-xs">© {new Date().getFullYear()} Steve Wall</p>
+        <p className="text-text-muted text-xs">© <CurrentYear /> Steve Wall</p>
         <p className="text-text-muted text-xs">Agentic Systems Architect</p>
       </div>
     </section>

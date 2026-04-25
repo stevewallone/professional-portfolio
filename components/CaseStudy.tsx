@@ -6,7 +6,7 @@ const metrics = [
   { value: 180000, suffix: '', label: 'lines of code' },
   { value: 1, suffix: '', label: 'engineer' },
   { value: 7, suffix: '', label: 'IT roles covered' },
-  { value: '100', suffix: '%', label: 'CI/CD automated' },
+  { value: 100, suffix: '%', label: 'CI/CD automated' },
 ]
 
 const roles = [
