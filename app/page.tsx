@@ -1,7 +1,12 @@
+import { Nav } from '@/components/Nav'
+
 export default function Home() {
   return (
     <main>
-      <p className="text-accent p-8">Portfolio — coming soon</p>
+      <Nav />
+      <div className="h-screen flex items-center justify-center">
+        <p className="text-accent">Sections coming...</p>
+      </div>
     </main>
   )
 }
