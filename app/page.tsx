@@ -1,12 +1,11 @@
 import { Nav } from '@/components/Nav'
+import { Hero } from '@/components/Hero'
 
 export default function Home() {
   return (
     <main>
       <Nav />
-      <div className="h-screen flex items-center justify-center">
-        <p className="text-accent">Sections coming...</p>
-      </div>
+      <Hero />
     </main>
   )
 }
