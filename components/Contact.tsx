@@ -29,10 +29,10 @@ export function Contact() {
         <FadeUp>
           <SectionLabel>Contact</SectionLabel>
           <h2 className="text-4xl md:text-5xl font-black text-white leading-tight tracking-tight mb-4">
-            Let's build something<br />with agents.
+            Let&apos;s build something<br />with agents.
           </h2>
           <p className="text-text-muted text-base leading-relaxed max-w-md mb-10">
-            Whether you're hiring, have a project, or just want to talk agentic engineering — reach out.
+            Whether you&apos;re hiring, have a project, or just want to talk agentic engineering — reach out.
           </p>
         </FadeUp>
 

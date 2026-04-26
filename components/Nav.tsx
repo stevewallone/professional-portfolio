@@ -44,7 +44,7 @@ export function Nav() {
             href="#contact"
             className="bg-gradient-to-r from-accent to-accent-violet text-white text-xs font-bold px-4 py-2 rounded-lg hover:opacity-90 transition-opacity"
           >
-            Let's Talk
+            Let&apos;s Talk
           </a>
         </div>
       </div>
